@@ -1,0 +1,501 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T08:13:25+00:00",
+  "title": "Design System: Resolve Aí",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Papel Frio",
+        "canonical": "oklch(96.9% 0.003 248)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#262627",
+          "#444546",
+          "#646668",
+          "#87898B",
+          "#ADAEAF",
+          "#D0D1D2",
+          "#EEEEEF"
+        ]
+      },
+      "sheet": {
+        "role": "neutral",
+        "displayName": "Folha",
+        "canonical": "oklch(100% 0 0)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#262626",
+          "#454545",
+          "#666666",
+          "#898989",
+          "#AEAEAE",
+          "#D1D1D1",
+          "#EEEEEE"
+        ]
+      },
+      "graphite": {
+        "role": "neutral",
+        "displayName": "Grafite",
+        "canonical": "oklch(27% 0.009 248)",
+        "tonalRamp": [
+          "#0A0B0C",
+          "#252729",
+          "#424549",
+          "#62676B",
+          "#858A8F",
+          "#ABAEB2",
+          "#CFD1D4",
+          "#EDEEF0"
+        ]
+      },
+      "graphite-soft": {
+        "role": "neutral",
+        "displayName": "Grafite Suave",
+        "canonical": "oklch(48.5% 0.014 248)",
+        "tonalRamp": [
+          "#0A0B0D",
+          "#24272A",
+          "#40464B",
+          "#60676E",
+          "#838A92",
+          "#A9AFB4",
+          "#CED1D5",
+          "#EDEFF1"
+        ]
+      },
+      "graphite-mute": {
+        "role": "neutral",
+        "displayName": "Grafite Apagado",
+        "canonical": "oklch(65.1% 0.013 252)",
+        "tonalRamp": [
+          "#0A0B0C",
+          "#24272A",
+          "#41454A",
+          "#61676D",
+          "#848A91",
+          "#AAAEB4",
+          "#CED1D5",
+          "#EDEFF0"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Régua",
+        "canonical": "oklch(89.5% 0.009 248)",
+        "tonalRamp": [
+          "#0A0B0C",
+          "#252729",
+          "#424549",
+          "#62676B",
+          "#858A8E",
+          "#ABAEB2",
+          "#CFD1D3",
+          "#EDEEF0"
+        ]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Régua Forte",
+        "canonical": "oklch(82.3% 0.012 248)",
+        "tonalRamp": [
+          "#0A0B0C",
+          "#24272A",
+          "#41464A",
+          "#61676D",
+          "#838A91",
+          "#AAAFB3",
+          "#CED1D5",
+          "#EDEFF0"
+        ]
+      },
+      "rail": {
+        "role": "neutral",
+        "displayName": "Trilho",
+        "canonical": "oklch(30.6% 0.011 248)",
+        "tonalRamp": [
+          "#0A0B0C",
+          "#242729",
+          "#41464A",
+          "#61676C",
+          "#848A90",
+          "#AAAEB3",
+          "#CED1D4",
+          "#EDEFF0"
+        ]
+      },
+      "rail-text": {
+        "role": "neutral",
+        "displayName": "Texto do Trilho",
+        "canonical": "oklch(92.8% 0.006 129)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#262725",
+          "#444543",
+          "#656763",
+          "#888A86",
+          "#ADAEAC",
+          "#D0D1CF",
+          "#EEEFEE"
+        ]
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Azul-Caneta",
+        "canonical": "oklch(44.6% 0.179 264)",
+        "tonalRamp": [
+          "#040A1D",
+          "#0E2254",
+          "#1B3D92",
+          "#305CCB",
+          "#5182F4",
+          "#85ACFF",
+          "#B6D1FF",
+          "#E0EFFF"
+        ]
+      },
+      "ink-dark": {
+        "role": "primary",
+        "displayName": "Azul-Caneta Fundo",
+        "canonical": "oklch(38.5% 0.152 264)",
+        "tonalRamp": [
+          "#040A1A",
+          "#12244D",
+          "#224086",
+          "#3860BC",
+          "#5A85E4",
+          "#8BADF4",
+          "#BAD1FF",
+          "#E2EFFF"
+        ]
+      },
+      "ink-tint": {
+        "role": "primary",
+        "displayName": "Azul-Caneta Lavado",
+        "canonical": "oklch(93.7% 0.02 267)",
+        "tonalRamp": [
+          "#0A0B0D",
+          "#24262C",
+          "#41454E",
+          "#616672",
+          "#848996",
+          "#AAAEB7",
+          "#CED1D7",
+          "#EDEEF2"
+        ]
+      },
+      "serial": {
+        "role": "secondary",
+        "displayName": "Vermelho de Numeração",
+        "canonical": "oklch(52.5% 0.191 29)",
+        "tonalRamp": [
+          "#1B0302",
+          "#4C0705",
+          "#850606",
+          "#BB1F18",
+          "#E54D40",
+          "#F98A7B",
+          "#FFBCB1",
+          "#FFE4DD"
+        ]
+      },
+      "stamp-aberta": {
+        "role": "tertiary",
+        "displayName": "Tinta Âmbar (Aberta)",
+        "canonical": "oklch(55.1% 0.125 64)",
+        "tonalRamp": [
+          "#140801",
+          "#3C1E00",
+          "#693600",
+          "#965300",
+          "#BD772A",
+          "#D6A271",
+          "#ECCAAB",
+          "#FDEBDA"
+        ]
+      },
+      "stamp-em-analise": {
+        "role": "tertiary",
+        "displayName": "Tinta Violeta (Em análise)",
+        "canonical": "oklch(47.2% 0.163 299)",
+        "tonalRamp": [
+          "#0E0719",
+          "#2D1A4A",
+          "#502E81",
+          "#754AB5",
+          "#986EDD",
+          "#B89DEE",
+          "#D7C7FC",
+          "#F2E9FF"
+        ]
+      },
+      "stamp-em-atendimento": {
+        "role": "tertiary",
+        "displayName": "Tinta Azul (Em atendimento)",
+        "canonical": "oklch(44.6% 0.179 264)",
+        "tonalRamp": [
+          "#040A1D",
+          "#0E2254",
+          "#1B3D92",
+          "#305CCB",
+          "#5182F4",
+          "#85ACFF",
+          "#B6D1FF",
+          "#E0EFFF"
+        ]
+      },
+      "stamp-resolvida": {
+        "role": "tertiary",
+        "displayName": "Tinta Verde (Resolvida)",
+        "canonical": "oklch(49.9% 0.11 156)",
+        "tonalRamp": [
+          "#030E07",
+          "#072F1A",
+          "#0B532F",
+          "#20784A",
+          "#4A9D6C",
+          "#85BD99",
+          "#B8DBC3",
+          "#E1F4E7"
+        ]
+      },
+      "stamp-cancelada": {
+        "role": "tertiary",
+        "displayName": "Tinta Cinza (Cancelada)",
+        "canonical": "oklch(54.3% 0.011 253)",
+        "tonalRamp": [
+          "#0A0B0C",
+          "#242729",
+          "#42454A",
+          "#62676C",
+          "#848A90",
+          "#AAAEB3",
+          "#CFD1D4",
+          "#EDEEF0"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Frase de abertura do login, apenas."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Título de página e da ocorrência."
+      },
+      "headline-sm": {
+        "displayName": "Headline Sm",
+        "purpose": "Título da folha de login/cadastro."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Títulos de seção e de diálogo."
+      },
+      "title-sm": {
+        "displayName": "Title Sm",
+        "purpose": "Subtítulo raro (avaliação registrada)."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Números do resumo da fila."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Texto corrido, até 70ch."
+      },
+      "body-sm": {
+        "displayName": "Body Sm",
+        "purpose": "Metadados, rótulos de fatos e indicadores."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Botões e abas, caixa normal."
+      },
+      "serial": {
+        "displayName": "Serial",
+        "purpose": "Número de protocolo; 20px/0.04em no cabeçalho do detalhe."
+      },
+      "stamp": {
+        "displayName": "Stamp",
+        "purpose": "Exclusivo do carimbo de status; 11.5px pequeno, 15px grande, caixa alta."
+      }
+    },
+    "shadows": [
+      {
+        "name": "dialog",
+        "value": "0 18px 48px rgba(35,39,43,0.18)",
+        "purpose": "Diálogos de mudança de status."
+      },
+      {
+        "name": "auth-sheet",
+        "value": "0 1px 2px rgba(35,39,43,0.06), 0 12px 32px rgba(35,39,43,0.08)",
+        "purpose": "Folha de entrar/cadastrar, a única superfície isolada."
+      }
+    ],
+    "motion": [
+      {
+        "name": "stamp-press",
+        "value": "220ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Carimbo novo desce de 1.35x desfocado até 1x ao confirmar uma mudança de status."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "Animações e transições zeradas sob prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "600px"
+      },
+      {
+        "name": "md",
+        "value": "900px"
+      },
+      {
+        "name": "lg",
+        "value": "1200px"
+      }
+    ],
+    "focus": {
+      "value": "2px solid #1F48B5, offset 2px",
+      "onRail": "2px solid #FFFFFF"
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Ação que avança: registrar, mudar status, enviar avaliação.",
+      "html": "<button class=\"ds-btn-primary\">Registrar ocorrência</button>",
+      "css": ".ds-btn-primary { font-family: Archivo, system-ui, -apple-system, 'Segoe UI', sans-serif; background: #1F48B5; color: #FFFFFF; border: none; border-radius: 6px; min-height: 38px; padding: 6px 16px; font-size: 14px; font-weight: 600; letter-spacing: 0; cursor: pointer; transition: background-color 150ms; } .ds-btn-primary:hover { background: #183A93; } .ds-btn-primary:focus-visible { outline: 2px solid #1F48B5; outline-offset: 2px; } .ds-btn-primary:disabled { background: #E1E4E8; color: #8A9097; }"
+    },
+    {
+      "name": "Outlined Button",
+      "kind": "button",
+      "refersTo": "button-outlined",
+      "description": "Ação secundária com peso, como Comentar.",
+      "html": "<button class=\"ds-btn-outlined\">Comentar</button>",
+      "css": ".ds-btn-outlined { font-family: Archivo, system-ui, -apple-system, 'Segoe UI', sans-serif; background: transparent; color: #1F48B5; border: 1px solid #BFC6CD; border-radius: 6px; min-height: 38px; padding: 6px 16px; font-size: 14px; font-weight: 600; cursor: pointer; transition: border-color 150ms, background-color 150ms; } .ds-btn-outlined:hover { border-color: #596067; background: rgba(31,72,181,0.04); } .ds-btn-outlined:focus-visible { outline: 2px solid #1F48B5; outline-offset: 2px; }"
+    },
+    {
+      "name": "Text Button",
+      "kind": "button",
+      "refersTo": "button-text",
+      "description": "Voltar, Cancelar, Limpar filtros; variante vermelha para cancelar ocorrência.",
+      "html": "<button class=\"ds-btn-text\">Voltar para a lista</button> <button class=\"ds-btn-text ds-btn-text--danger\">Cancelar ocorrência</button>",
+      "css": ".ds-btn-text { font-family: Archivo, system-ui, -apple-system, 'Segoe UI', sans-serif; background: transparent; color: #1F48B5; border: none; border-radius: 6px; min-height: 38px; padding: 6px 8px; font-size: 14px; font-weight: 600; cursor: pointer; } .ds-btn-text:hover { background: rgba(31,72,181,0.06); } .ds-btn-text:focus-visible { outline: 2px solid #1F48B5; outline-offset: 2px; } .ds-btn-text--danger { color: #C0261E; } .ds-btn-text--danger:hover { background: rgba(192,38,30,0.06); }"
+    },
+    {
+      "name": "Outlined Input",
+      "kind": "input",
+      "refersTo": "input-outlined",
+      "description": "Campo padrão em filtros, login, diálogos e comentários.",
+      "html": "<label class=\"ds-input\"><span class=\"ds-input__label\">E-mail</span><input class=\"ds-input__field\" placeholder=\"voce@exemplo.com\"></label>",
+      "css": ".ds-input { font-family: Archivo, system-ui, -apple-system, 'Segoe UI', sans-serif; display: flex; flex-direction: column; gap: 4px; max-width: 360px; } .ds-input__label { font-size: 13px; color: #596067; } .ds-input__field { font: inherit; font-size: 15px; color: #23272B; background: #FFFFFF; border: 1px solid #BFC6CD; border-radius: 6px; padding: 14px 14px; outline: none; transition: border-color 150ms; } .ds-input__field:hover { border-color: #596067; } .ds-input__field:focus-visible { border-color: #1F48B5; box-shadow: inset 0 0 0 1px #1F48B5; }"
+    },
+    {
+      "name": "Ruled Input",
+      "kind": "input",
+      "refersTo": "input-ruled",
+      "description": "Campo pautado do formulário de registro: rótulo acima, texto sobre a linha.",
+      "html": "<label class=\"ds-ruled\"><span class=\"ds-ruled__label\">Título</span><input class=\"ds-ruled__field\" placeholder=\"Ex.: Lâmpada queimada no hall do bloco B\"></label>",
+      "css": ".ds-ruled { font-family: Archivo, system-ui, -apple-system, 'Segoe UI', sans-serif; display: flex; flex-direction: column; max-width: 560px; } .ds-ruled__label { font-size: 15px; font-weight: 600; color: #23272B; margin-bottom: 10px; } .ds-ruled:focus-within .ds-ruled__label { color: #1F48B5; } .ds-ruled__field { font: inherit; font-size: 16px; color: #23272B; background: transparent; border: none; border-bottom: 1px solid #D8DDE2; padding: 4px 0; outline: none; transition: border-color 150ms; } .ds-ruled__field:hover { border-bottom-color: #23272B; } .ds-ruled__field:focus-visible { border-bottom: 2px solid #1F48B5; padding-bottom: 3px; }"
+    },
+    {
+      "name": "Status Stamp",
+      "kind": "custom",
+      "refersTo": "stamp-medium",
+      "description": "Assinatura do sistema: selo de moldura dupla, inclinado, com data opcional; desce em 220ms ao confirmar.",
+      "html": "<div class=\"ds-stamps\"><span class=\"ds-stamp\" style=\"--ink:#A35F00;--tilt:-2.5deg\">Aberta<small>12/11/2026</small></span><span class=\"ds-stamp\" style=\"--ink:#6A3EA8;--tilt:1.5deg\">Em análise<small>12/11/2026</small></span><span class=\"ds-stamp\" style=\"--ink:#1F48B5;--tilt:-1deg\">Em atendimento<small>13/11/2026</small></span><span class=\"ds-stamp ds-stamp--press\" style=\"--ink:#1C7547;--tilt:2deg\">Resolvida<small>14/11/2026</small></span><span class=\"ds-stamp ds-stamp--sm\" style=\"--ink:#6B7076;--tilt:-0.5deg\">Cancelada</span></div>",
+      "css": ".ds-stamps { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; padding: 12px; background: #F3F5F7; } .ds-stamp { font-family: Archivo, system-ui, -apple-system, 'Segoe UI', sans-serif; display: inline-flex; flex-direction: column; align-items: center; color: var(--ink); border: 2px solid currentColor; outline: 1px solid currentColor; outline-offset: 2px; border-radius: 5px; padding: 3px 10px; margin: 0 3px; font-size: 12.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; line-height: 1.25; white-space: nowrap; transform: rotate(var(--tilt)); mix-blend-mode: multiply; } .ds-stamp small { font-size: 11px; font-weight: 600; letter-spacing: 0.04em; opacity: 0.85; font-variant-numeric: tabular-nums; } .ds-stamp--sm { font-size: 11.5px; border-width: 1.25px; outline-offset: 1.5px; border-radius: 4px; padding: 1px 6px; } .ds-stamp--press { animation: ds-press 220ms cubic-bezier(0.16, 1, 0.3, 1) both; } .ds-stamp--press:hover { animation: none; } @keyframes ds-press { 0% { opacity: 0; transform: scale(1.35) rotate(var(--tilt)); filter: blur(2px); } 60% { opacity: 1; transform: scale(0.96) rotate(var(--tilt)); filter: blur(0); } 100% { opacity: 1; transform: scale(1) rotate(var(--tilt)); } } @media (prefers-reduced-motion: reduce) { .ds-stamp--press { animation: none; } }"
+    },
+    {
+      "name": "Queue Summary",
+      "kind": "custom",
+      "refersTo": "figure",
+      "description": "Faixa de indicadores separada por réguas, sem caixas; alerta em vermelho.",
+      "html": "<section class=\"ds-summary\"><div><p>Em aberto</p><strong>3</strong><p>de 5 registradas</p></div><div class=\"ds-alert\"><p>Sem responsável</p><strong>1</strong><p>precisam de alguém</p></div><div><p>Paradas há mais de 7 dias</p><strong>0</strong><p>nenhuma atrasada</p></div><div><p>Tempo médio até resolver</p><strong>2 dias</strong></div></section>",
+      "css": ".ds-summary { font-family: Archivo, system-ui, -apple-system, 'Segoe UI', sans-serif; display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid #BFC6CD; border-bottom: 1px solid #D8DDE2; background: #F3F5F7; font-variant-numeric: tabular-nums; } .ds-summary > div { padding: 14px 18px; border-left: 1px solid #D8DDE2; } .ds-summary > div:first-child { border-left: none; padding-left: 0; } .ds-summary p { margin: 0; font-size: 13px; line-height: 1.55; color: #596067; } .ds-summary strong { display: block; font-size: 26px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.25; color: #23272B; } .ds-summary .ds-alert strong, .ds-summary .ds-alert p:last-child { color: #C0261E; }"
+    },
+    {
+      "name": "Queue Row",
+      "kind": "custom",
+      "refersTo": "protocol-serial",
+      "description": "Linha da fila: protocolo vermelho, título, prioridade em barras e carimbo pequeno.",
+      "html": "<a class=\"ds-row\" href=\"#\"><span class=\"ds-serial\">#0000B99A</span><span><strong>Lâmpada queimada no hall do bloco B</strong><em>Iluminação, Bloco B, hall de entrada</em><span class=\"ds-prio\" aria-label=\"Prioridade urgente\"><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i> Urgente</span></span><span class=\"ds-stamp-sm\">Aberta</span></a>",
+      "css": ".ds-row { font-family: Archivo, system-ui, -apple-system, 'Segoe UI', sans-serif; display: grid; grid-template-columns: 96px 1fr auto; gap: 16px; align-items: center; padding: 14px 8px; border-top: 1px solid #BFC6CD; border-bottom: 1px solid #D8DDE2; background: #F3F5F7; color: #23272B; text-decoration: none; font-variant-numeric: tabular-nums; } .ds-row:hover { background: #FFFFFF; } .ds-row:focus-visible { outline: 2px solid #1F48B5; outline-offset: -2px; } .ds-row strong { display: block; font-size: 15px; font-weight: 600; } .ds-row em { display: block; font-style: normal; font-size: 13px; color: #596067; } .ds-serial { color: #C0261E; font-size: 13px; font-weight: 600; letter-spacing: 0.02em; } .ds-prio { display: inline-flex; align-items: flex-end; gap: 2px; margin-top: 6px; font-size: 13.5px; font-weight: 600; color: #C0261E; } .ds-prio i { width: 3px; background: #D8DDE2; border-radius: 1px; } .ds-prio i.on { background: #C0261E; } .ds-prio i:nth-child(1) { height: 5px; } .ds-prio i:nth-child(2) { height: 7.5px; } .ds-prio i:nth-child(3) { height: 10px; } .ds-prio i:nth-child(4) { height: 12px; margin-right: 6px; } .ds-stamp-sm { color: #A35F00; border: 1.25px solid currentColor; outline: 1px solid currentColor; outline-offset: 1.5px; border-radius: 4px; padding: 1px 6px; font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; transform: rotate(-1.5deg); mix-blend-mode: multiply; }"
+    },
+    {
+      "name": "Navigation Rail",
+      "kind": "nav",
+      "refersTo": "nav-rail",
+      "description": "Trilho lateral grafite de 232px; item ativo em branco a 10%.",
+      "html": "<nav class=\"ds-rail\" aria-label=\"Navegação principal\"><div class=\"ds-rail__logo\"><svg viewBox=\"0 0 28 28\" width=\"26\" height=\"26\" aria-hidden=\"true\"><rect x=\"2.5\" y=\"2.5\" width=\"23\" height=\"23\" rx=\"5\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><path d=\"M8.5 14.5l3.6 3.6 7.4-8.2\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>Resolve Aí</div><a href=\"#\" class=\"ds-rail__item is-active\">Fila de ocorrências</a><a href=\"#\" class=\"ds-rail__item\">Relatórios</a><a href=\"#\" class=\"ds-rail__item\">Registrar ocorrência</a></nav>",
+      "css": ".ds-rail { font-family: Archivo, system-ui, -apple-system, 'Segoe UI', sans-serif; width: 232px; background: #2B3035; color: #E6E8E4; padding: 22px 10px 16px; display: flex; flex-direction: column; gap: 2px; } .ds-rail__logo { display: flex; align-items: center; gap: 8px; padding: 0 10px 24px; color: #FFFFFF; font-weight: 700; font-size: 19px; letter-spacing: -0.02em; } .ds-rail__item { display: block; padding: 7px 16px; border-radius: 6px; color: inherit; text-decoration: none; font-size: 14px; font-weight: 500; opacity: 0.78; } .ds-rail__item:hover { background: rgba(255,255,255,0.14); opacity: 1; } .ds-rail__item.is-active { background: rgba(255,255,255,0.10); font-weight: 600; opacity: 1; } .ds-rail__item:focus-visible { outline: 2px solid #FFFFFF; outline-offset: -2px; opacity: 1; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "A Prancheta de Vistoria",
+    "overview": "**Creative North Star: \"A Prancheta de Vistoria\"**\n\nCada ocorrência é um formulário de vistoria preso numa prancheta: papel limpo, texto em grafite, anotações a caneta azul, número de protocolo impresso em vermelho como num bloco numerado, e o andamento registrado com carimbos de borracha. A interface não decora o registro; ela o preenche. A hierarquia vem do tipo, do espaço e de réguas finas, não de caixas.\n\nA densidade é de ferramenta de trabalho: tabela compacta para o gestor, leitura em coluna para o solicitante, tudo em uma única família tipográfica (Archivo) com números tabulares. O único gesto expressivo do sistema é o carimbo de status: selo de moldura dupla, levemente torto, com data, que \"desce\" sobre o papel quando uma mudança é confirmada. Todo o resto é contido para que o carimbo fale.\n\nRejeições confirmadas: títulos em fonte condensada, composição e cores de template de helpdesk, e excesso de caixas, bordas e cartões. Chips coloridos preenchidos não representam status; o carimbo representa.",
+    "keyCharacteristics": [
+      "Papel branco frio como chão, folha branca pura só onde há algo a preencher ou destacar ao passar o mouse.",
+      "Separação por réguas de 1px e espaço; seções do painel lateral abertas por uma régua grossa de 2px.",
+      "Uma família (Archivo 400/500/600/700), números tabulares em todo o corpo.",
+      "Status sempre como carimbo em tinta própria, nunca como chip preenchido.",
+      "Protocolo em vermelho de numeração; vermelho também marca o que pede atenção (sem responsável, urgente, atrasadas).",
+      "Trilho lateral em grafite escuro, a única superfície escura do sistema."
+    ],
+    "rules": [
+      {
+        "name": "The Stamp Ink Rule",
+        "body": "As tintas de carimbo significam status e só status. Uma tinta de carimbo fora de um carimbo precisa representar o mesmo status que nomeia.",
+        "section": "colors"
+      },
+      {
+        "name": "The Red Number Rule",
+        "body": "Vermelho identifica (protocolo) ou alerta (sem responsável, urgente, atrasada, cancelar). Sempre como texto ou traço, nunca como fundo.",
+        "section": "colors"
+      },
+      {
+        "name": "The Cool Paper Rule",
+        "body": "O chão é papel frio; a folha branca aparece só onde se escreve (campos), onde se aponta (hover de linha) ou onde algo flutua (diálogo, login).",
+        "section": "colors"
+      },
+      {
+        "name": "The One Family Rule",
+        "body": "Archivo e nada mais. Hierarquia por peso e tamanho, nunca por uma segunda família ou por fonte condensada.",
+        "section": "typography"
+      },
+      {
+        "name": "The Stamp Caps Rule",
+        "body": "Caixa alta espaçada pertence ao carimbo, porque é como um carimbo de borracha se escreve. Rótulos, títulos e botões ficam em caixa normal.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Paper Rule",
+        "body": "Conteúdo dentro da aplicação nunca ganha sombra nem cartão. Se uma seção precisa se separar, ela recebe uma régua, não uma caixa.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** mostrar status sempre com o carimbo de moldura dupla na tinta do status, inclinado conforme as regras acima.",
+      "**Do** separar blocos com réguas (1px régua, 1px régua forte para abrir, 2px grafite para seções do painel) e espaço da grade de 8px.",
+      "**Do** usar Archivo com números tabulares em tudo que é contado, datado ou numerado.",
+      "**Do** escrever protocolo e alertas de atenção em vermelho de numeração, como texto.",
+      "**Do** manter o chão em papel frio e reservar a folha branca para campos, hover de linha e superfícies que flutuam.",
+      "**Do** animar só o carimbo novo (220ms) e respeitar `prefers-reduced-motion`."
+    ],
+    "donts": [
+      "**Don't** representar status com chips preenchidos, pílulas coloridas ou fundos tingidos.",
+      "**Don't** envolver seções da aplicação em cartões com borda ou sombra; a única folha com sombra é a do login.",
+      "**Don't** usar fonte condensada ou uma segunda família para títulos.",
+      "**Don't** usar uma tinta de carimbo para algo que não seja o status que ela nomeia.",
+      "**Don't** pôr caixa alta espaçada em rótulos, títulos ou botões; ela é do carimbo.",
+      "**Don't** usar grafite apagado em texto que precise ser lido; ele não atinge AA."
+    ]
+  }
+}
